@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://d06d3oj7osvuh"]
+
+[ext_resource type="Script" uid="uid://dquv0jp5ksn73" path="res://Bird.cs" id="1_g5k2s"]
+[ext_resource type="Texture2D" uid="uid://b0lgy2xayjn20" path="res://Flappy Bird Assets/Player/StyleBird1/Bird1-3.png" id="2_crnqq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g5k2s"]
+size = Vector2(64, 50)
+
+[node name="Bird" type="CharacterBody2D"]
+collision_mask = 3
+script = ExtResource("1_g5k2s")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = 5
+texture_filter = 1
+scale = Vector2(4, 4)
+texture = ExtResource("2_crnqq")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+z_index = 5
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_g5k2s")

@@ -1,0 +1,78 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1769651961
+BackgroundScroller.cs::CSharpScript::123760867970278391::1769548415::0::1::::<>Node2D<><>0<>0<><>::
+Bird.cs::CSharpScript::8324891303324102208::1769548406::0::1::::<>CharacterBody2D<><>0<>0<><>::
+bird.tscn::PackedScene::8978211756317118771::1769029914::0::1::::<><><>0<>0<><>::uid://dquv0jp5ksn73::::res://Bird.cs<>uid://b0lgy2xayjn20::::res://Flappy Bird Assets/Player/StyleBird1/Bird1-3.png
+export_presets.cfg::TextFile::-1::1769619224::0::1::::<><><>0<>0<><>::
+GroundScroller.cs::CSharpScript::4350888058815352325::1769460306::0::1::::<>Node2D<><>0<>0<><>::
+icon.svg::CompressedTexture2D::2749605730106654074::1768325489::1768325496::1::::<><><>0<>0<>0cb02b61f91f6059eb0b2fd2ca587ad2<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+Main.cs::CSharpScript::4441364644556825652::1769548330::0::1::::<>Node2D<><>0<>0<><>::
+main.tscn::PackedScene::3892184959683062799::1769544897::0::1::::<><><>0<>0<><>::uid://b4jovkt6hwkci::::res://Main.cs<>uid://d06d3oj7osvuh::::res://bird.tscn<>uid://c17ltaj2k28qb::::res://PipePair.tscn<>uid://caoq171ni0pgh::::res://Flappy Bird Assets/lower-pixel/LowresPixel-Regular.otf<>uid://b07k84pqjw60::::res://BackgroundScroller.cs<>uid://cwbnn520iodsk::::res://Flappy Bird Assets/Background/Background5.png<>uid://dosh24g76ox43::::res://Flappy Bird Assets/Tiles/Style 4/SimpleStyle4.png<>uid://b28uqxg0i4awr::::res://GroundScroller.cs<>uid://cd1o3hcuja50o::::res://GameSounds/sfx_wing.wav<>uid://d1kv4tir6of3r::::res://GameSounds/sfx_point.wav<>uid://qcgkqp0xo0bi::::res://GameSounds/sfx_hit.wav<>uid://daa7rovlp6d3d::::res://GameSounds/sfx_die.wav
+PipePair.cs::CSharpScript::6744170404133393031::1768783489::0::1::::<>Node2D<><>0<>0<><>::
+PipePair.tscn::PackedScene::6664513222254040509::1769029926::0::1::::<><><>0<>0<><>::uid://c3c6rbn76vyj4::::res://PipePair.cs<>uid://co8y1apj7whql::::res://Flappy Bird Assets/Tiles/Style 1/PipeStyle1.png
+::res://Flappy Bird Assets/::1769030786
+demo-img-1.png::CompressedTexture2D::3398591239988894532::1625177672::1768325764::1::::<><><>0<>0<>97f368c10adfe1cf4d37ef172fbde487<>res://.godot/imported/demo-img-1.png-64af6fbbc9c1a5068ddabf0890178f47.ctex::
+demo-img-2.png::CompressedTexture2D::6649117506920398440::1643151608::1768325764::1::::<><><>0<>0<>82b1713ffd5121534c18d93992651aa4<>res://.godot/imported/demo-img-2.png-262bfdf568c3e7911d40baf39911bd34.ctex::
+demo-img-3.png::CompressedTexture2D::1892081072395294492::1642381910::1768325764::1::::<><><>0<>0<>5425e03c761c1befff331952518665a3<>res://.godot/imported/demo-img-3.png-9b29bc55336e2c93b599963a48537e14.ctex::
+demo-img-4.png::CompressedTexture2D::7951913747371209965::1700797898::1768325764::1::::<><><>0<>0<>0ee95ec6cafadfdaf1240ed1fd246d40<>res://.godot/imported/demo-img-4.png-d686762b3abeedcc5354db389ba9cc88.ctex::
+readme.txt::TextFile::-1::1700798800::0::1::::<><><>0<>0<><>::
+::res://Flappy Bird Assets/Background/::1768325777
+Background1.png::CompressedTexture2D::7036848666287062990::1625176092::1768325764::1::::<><><>0<>0<>6dda037cbdf0ddc1e7598cc91230ba99<>res://.godot/imported/Background1.png-243d76287f47ec6b8b45a6d7a0a570c6.ctex::
+Background2.png::CompressedTexture2D::3401037207956485714::1625176110::1768325764::1::::<><><>0<>0<>555b3ab22d18024abd6791e85420d3ae<>res://.godot/imported/Background2.png-412fb9929efa0f5c593ef88cf38cdf9f.ctex::
+Background3.png::CompressedTexture2D::2226293177761597552::1625176124::1768325764::1::::<><><>0<>0<>5f51bb9f22dcfb10b7ddba59a9aa6814<>res://.godot/imported/Background3.png-7640f08ce5a3743f225621466fa73d5f.ctex::
+Background4.png::CompressedTexture2D::3483814069977404548::1625176138::1768325764::1::::<><><>0<>0<>72654b68328689e8479b3795d8b591aa<>res://.godot/imported/Background4.png-469ce95e732d4642eb7443d968a0549b.ctex::
+Background5.png::CompressedTexture2D::6319874459961056202::1625176176::1768325764::1::::<><><>0<>0<>c032781ef020ab82f98d1af4fe25a282<>res://.godot/imported/Background5.png-eacafd09b92aae62273c849a0c8670c2.ctex::
+Background6-Sheet.png::CompressedTexture2D::1507764256348018995::1663622970::1768325764::1::::<><><>0<>0<>7f8b5c2495883163015d65424b1706eb<>res://.godot/imported/Background6-Sheet.png-7e12cf8a55d14ba4bce3bd733d299de5.ctex::
+Background6.png::CompressedTexture2D::7112658805424553970::1642380762::1768325764::1::::<><><>0<>0<>b04d94304a2e099f1a2f9df9d906ed09<>res://.godot/imported/Background6.png-1e78ac5cb86455fd9bc66ad465be42ad.ctex::
+Background7.png::CompressedTexture2D::6320840041926180773::1700793750::1768325764::1::::<><><>0<>0<>41d656a6f7e72adde8d7d705e5d1a5da<>res://.godot/imported/Background7.png-f4f0db87693b4de90fc3352639812bcc.ctex::
+Background8.png::CompressedTexture2D::7238113178380451856::1700793762::1768325764::1::::<><><>0<>0<>1813d8e435155da1a148452a2fa6d49d<>res://.godot/imported/Background8.png-3acdb2851b520649df21575160dcec4f.ctex::
+Background9.png::CompressedTexture2D::2940863050160057643::1700793770::1768325764::1::::<><><>0<>0<>21c2fb7f71cf2fce7a3c2346640936bf<>res://.godot/imported/Background9.png-cde5a02022f0675b8086e5115e87baa6.ctex::
+::res://Flappy Bird Assets/lower-pixel/::1769030786
+Lowres Pixel - 1.jpg::CompressedTexture2D::7342167832525057391::1695674194::1769030782::1::::<><><>0<>0<>2171fb743bc2454d84fae7ff0a2d1076<>res://.godot/imported/Lowres Pixel - 1.jpg-7509c2de3407710aa4ba8af0bf6f2258.ctex::
+LowresPixel-Regular.otf::FontFile::4802762279983300471::1695674200::1769030781::1::::<><><>0<>0<>48cc9b23700a270842f35870d691cef4<>res://.godot/imported/LowresPixel-Regular.otf-7ec438ed5136205a52886891594a9a6e.fontdata::
+Readme.txt::TextFile::-1::1695675610::0::1::::<><><>0<>0<><>::
+::res://Flappy Bird Assets/Player/::1769030594
+::res://Flappy Bird Assets/Player/StyleBird1/::1768325777
+AllBird1.png::CompressedTexture2D::6481266735889325537::1700796560::1768325764::1::::<><><>0<>0<>5e4d056b526847f0716adc5bcbb0e31f<>res://.godot/imported/AllBird1.png-57940d25e93765ed1ba0a4815f74ace6.ctex::
+Bird1-1.png::CompressedTexture2D::8063560294696328111::1700796590::1768325764::1::::<><><>0<>0<>287f09e862ca673fd8dc7bb34c830895<>res://.godot/imported/Bird1-1.png-c208f2e78e2a7aa2915d6aae1bfaf452.ctex::
+Bird1-2.png::CompressedTexture2D::2882230338726982575::1700796590::1768325764::1::::<><><>0<>0<>d453bad79a8471e8e220bd611877e84f<>res://.godot/imported/Bird1-2.png-0a10df68b41b384c59c71be77970f34f.ctex::
+Bird1-3.png::CompressedTexture2D::4164258544642281707::1700796590::1768325764::1::::<><><>0<>0<>aadca4808bdc14dd319147dc6560f4dd<>res://.godot/imported/Bird1-3.png-1553dcf3de6066ac8d34dbe6661a0b84.ctex::
+Bird1-4.png::CompressedTexture2D::5872804076719973748::1700796590::1768325764::1::::<><><>0<>0<>df7d9461872da9d5a8206138a7aa4450<>res://.godot/imported/Bird1-4.png-c7192f727e83ab2f64558e9b3b343c4b.ctex::
+Bird1-5.png::CompressedTexture2D::2624527326844988559::1700796590::1768325764::1::::<><><>0<>0<>10fda3a8727826b13a8eb02431e3cc8c<>res://.godot/imported/Bird1-5.png-1ea0a2cbe40627ca9b81432b8a181259.ctex::
+Bird1-6.png::CompressedTexture2D::4319101981852704394::1700796590::1768325764::1::::<><><>0<>0<>0bdb871053a5ad20631199aabdf3c47f<>res://.godot/imported/Bird1-6.png-d14c46b697b435eb9cd9511d02671319.ctex::
+Bird1-7.png::CompressedTexture2D::4844452467941174306::1700796590::1768325764::1::::<><><>0<>0<>09e1411fdae7587f1703d37150773b60<>res://.godot/imported/Bird1-7.png-d99847cb2fe371697e2456b40eb6769e.ctex::
+::res://Flappy Bird Assets/Player/StyleBird2/::1769030594
+AllBird2.png::CompressedTexture2D::3934559805216839681::1700796216::1768325764::1::::<><><>0<>0<>a6b77266b8bad4ad1bfbe31fa3b0914b<>res://.godot/imported/AllBird2.png-2842d8dc0012a1fddb6d7cfc1163a056.ctex::
+Bird2-1.png::CompressedTexture2D::5143787080271418481::1700796264::1768325764::1::::<><><>0<>0<>4db49ba661f98c3bd47e0076707edb9f<>res://.godot/imported/Bird2-1.png-cd3bfadae5de32b3021f06e66f9d6294.ctex::
+Bird2-2.png::CompressedTexture2D::3541537949675702450::1700796264::1768325764::1::::<><><>0<>0<>52795dd3085d077989f494a6e894455b<>res://.godot/imported/Bird2-2.png-9d5288261406ca1fde35feeb5644cf60.ctex::
+Bird2-3.png::CompressedTexture2D::2056320296107781337::1700796264::1768325764::1::::<><><>0<>0<>e0a10b80b63528ebc9dd1372f8e92241<>res://.godot/imported/Bird2-3.png-6d04cbee65d9559e3af0d8a6f6fab579.ctex::
+Bird2-4.png::CompressedTexture2D::4631877192835536494::1700796264::1768325764::1::::<><><>0<>0<>193f3818090df21f78da6cc8e84efd5b<>res://.godot/imported/Bird2-4.png-f62e86774fa21854ed827d7107124950.ctex::
+Bird2-5.png::CompressedTexture2D::7544049113310880124::1700796264::1768325764::1::::<><><>0<>0<>4a703b88997fa15abaa60fab9c6c2910<>res://.godot/imported/Bird2-5.png-111cc8d18af3e718e42091d6daa60d99.ctex::
+Bird2-6.png::CompressedTexture2D::3562359360460877547::1700796264::1768325764::1::::<><><>0<>0<>d7293845dad392a86b8bfb2308cecfe5<>res://.godot/imported/Bird2-6.png-b6d81fbc8e939449d5dcd6dc6c2ac8fd.ctex::
+Bird2-7.png::CompressedTexture2D::8753413726348903586::1700796264::1768325764::1::::<><><>0<>0<>5687614bb8195c9f77e081c143a1b372<>res://.godot/imported/Bird2-7.png-0ec8514048055c3724095867161c9f8a.ctex::
+::res://Flappy Bird Assets/Tiles/::1768933992
+::res://Flappy Bird Assets/Tiles/Style 1/::1768325771
+PipeStyle1.png::CompressedTexture2D::5825113306295171671::1643150502::1768325764::1::::<><><>0<>0<>d0f0cf0be05f06128f569af1b6c0c465<>res://.godot/imported/PipeStyle1.png-82baf44e42ed15416487d7277c671647.ctex::
+SimpleStyle1.png::CompressedTexture2D::6823665049648683773::1625176846::1768325764::1::::<><><>0<>0<>892a2a06fb3d6567d60451203289bb64<>res://.godot/imported/SimpleStyle1.png-f1632134953ccf0343901f1f4ea69227.ctex::
+TileStyle1.png::CompressedTexture2D::3695829189815354804::1643150294::1768325764::1::::<><><>0<>0<>e79109791fcf3389920a50f627284591<>res://.godot/imported/TileStyle1.png-1155f778ff9a33078ed720922ed1734b.ctex::
+::res://Flappy Bird Assets/Tiles/Style 2/::1768325771
+PipeStyle2.png::CompressedTexture2D::805284041117102646::1643150166::1768325764::1::::<><><>0<>0<>062e57e98716753d65baa0c828265c4e<>res://.godot/imported/PipeStyle2.png-f3bce3dedb5ab0d3d2bf27e25f3ba1b1.ctex::
+SimpleStyle2.png::CompressedTexture2D::1583319940166607067::1643150536::1768325764::1::::<><><>0<>0<>f55474de7ffb47900a1f086dfe99f54e<>res://.godot/imported/SimpleStyle2.png-a8d741c2700f2a6233a1bdabd51fed25.ctex::
+TileStyle2.png::CompressedTexture2D::3329424097038224294::1643149398::1768325764::1::::<><><>0<>0<>fe8fc53fdff6ec66eb9e329113d92def<>res://.godot/imported/TileStyle2.png-54221ab911accf317441f5efef4dbc60.ctex::
+::res://Flappy Bird Assets/Tiles/Style 3/::1768325777
+PipeStyle3.png::CompressedTexture2D::4344660742380690442::1643151464::1768325764::1::::<><><>0<>0<>0033d7879c7ac3ec5613ae2ab4b26939<>res://.godot/imported/PipeStyle3.png-24c8c1fb0b04fd8c7dbf03c2d67aaef0.ctex::
+SimpleStyle3.png::CompressedTexture2D::4417645595040641905::1642378352::1768325764::1::::<><><>0<>0<>d434e0418d26054b371bc4e7be22aed1<>res://.godot/imported/SimpleStyle3.png-de99e682f6a7b76d6e8d6295567f29b8.ctex::
+TileStyle3.png::CompressedTexture2D::1384865344318838296::1643151260::1768325764::1::::<><><>0<>0<>2a16d352114518530b409e4c2a3830a9<>res://.godot/imported/TileStyle3.png-23e1069319e6fe39e5a877f7c800ca60.ctex::
+::res://Flappy Bird Assets/Tiles/Style 4/::1768325771
+PipeStyle4.png::CompressedTexture2D::2527757515962558901::1691616028::1768325764::1::::<><><>0<>0<>b836cba1917d60fed5b0499542e092a4<>res://.godot/imported/PipeStyle4.png-975f51c757a9e39945401441abf489dd.ctex::
+SimpleStyle4.png::CompressedTexture2D::8179539430911548466::1691615680::1768325764::1::::<><><>0<>0<>597fbad2669eed40872eba214100f512<>res://.godot/imported/SimpleStyle4.png-2f5f4c382a2aa86cc4cfd19151b5fac6.ctex::
+TileStyle4.png::CompressedTexture2D::7609229812262793252::1691616352::1768325764::1::::<><><>0<>0<>867ddfe72b136d4a834e2d967edb81a6<>res://.godot/imported/TileStyle4.png-b75b06f1ab32ed215b48048630580e7a.ctex::
+::res://Flappy Bird Assets/Tiles/Style 5/::1768325771
+PipeStyle5.png::CompressedTexture2D::5066777426137868171::1700792092::1768325764::1::::<><><>0<>0<>1629e2ea5d50e4d2760c07503ca79310<>res://.godot/imported/PipeStyle5.png-3e37b7078a3e495394a625654d75ab03.ctex::
+SimpleStyle5.png::CompressedTexture2D::3951212918164073742::1700792122::1768325764::1::::<><><>0<>0<>e7e95b45e7b0c7d3f2e95b9b7ec36056<>res://.godot/imported/SimpleStyle5.png-36626a4df41f9f87b99dcdfd0ae536c7.ctex::
+TileStyle5.png::CompressedTexture2D::7909934332310022780::1700792146::1768325764::1::::<><><>0<>0<>481c6c232d7cd234bfe948b87e1fc2b1<>res://.godot/imported/TileStyle5.png-99d0d333cbb5c2107419e8d0b2e9092d.ctex::
+::res://GameSounds/::1769542289
+sfx_die.wav::AudioStreamWAV::7161236121633065551::1769542045::1769542284::1::::<><><>0<>0<>4a10886435b56377f1c677113ff377ba<>res://.godot/imported/sfx_die.wav-4982d56694075b845dcf03da4a7c35b2.sample::
+sfx_hit.wav::AudioStreamWAV::1127533278325154510::1769542038::1769542284::1::::<><><>0<>0<>4eaab90ac9a781a5fe731d99cc245088<>res://.godot/imported/sfx_hit.wav-3b8a5483effd2da22e8ac695b310ac95.sample::
+sfx_point.wav::AudioStreamWAV::9006143619196554333::1769542032::1769542284::1::::<><><>0<>0<>8dd6252da0ad2f378a9df56ccf711daa<>res://.godot/imported/sfx_point.wav-87ca8bd58ff1ef30b54b7ef803c55fbe.sample::
+sfx_wing.wav::AudioStreamWAV::5037982131707751912::1769542015::1769542284::1::::<><><>0<>0<>0c1e747c098a2f8ed18e28361e1ad26a<>res://.godot/imported/sfx_wing.wav-22e234f42617e15a0402c12c2b7af105.sample::

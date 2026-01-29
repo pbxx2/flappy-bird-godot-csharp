@@ -1,0 +1,52 @@
+[gd_scene load_steps=5 format=3 uid="uid://c17ltaj2k28qb"]
+
+[ext_resource type="Script" uid="uid://c3c6rbn76vyj4" path="res://PipePair.cs" id="1_bsgse"]
+[ext_resource type="Texture2D" uid="uid://co8y1apj7whql" path="res://Flappy Bird Assets/Tiles/Style 1/PipeStyle1.png" id="2_s6v3t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_enmtc"]
+size = Vector2(116, 494.9375)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bsgse"]
+size = Vector2(76, 160)
+
+[node name="PipePair" type="Node2D"]
+script = ExtResource("1_bsgse")
+
+[node name="TopPipe" type="StaticBody2D" parent="."]
+position = Vector2(0, -120)
+collision_layer = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="TopPipe"]
+texture_filter = 1
+position = Vector2(-2, -266.5)
+scale = Vector2(4, 7.6375003)
+texture = ExtResource("2_s6v3t")
+region_enabled = true
+region_rect = Rect2(0, 0, 32, 80)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TopPipe"]
+position = Vector2(0, -206.125)
+shape = SubResource("RectangleShape2D_enmtc")
+
+[node name="ScoreZone" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreZone"]
+shape = SubResource("RectangleShape2D_bsgse")
+
+[node name="BottomPipe" type="StaticBody2D" parent="."]
+position = Vector2(0, 120)
+collision_layer = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="BottomPipe"]
+texture_filter = 1
+position = Vector2(-1, 264)
+scale = Vector2(4, 7.575001)
+texture = ExtResource("2_s6v3t")
+region_enabled = true
+region_rect = Rect2(0, 0, 32, 80)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomPipe"]
+position = Vector2(0, 207.53125)
+shape = SubResource("RectangleShape2D_enmtc")
+
+[connection signal="body_entered" from="ScoreZone" to="." method="_on_area_2d_body_entered"]

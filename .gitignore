@@ -1,0 +1,21 @@
+# Godot
+.import/
+export/
+*.import
+.override.cfg
+
+# Godot C# / Mono
+.mono/
+data_*/
+# Build outputs
+bin/
+obj/
+
+# Editor/OS junk
+.DS_Store
+.vscode/
+.idea/
+
+# Saved user data (high scores etc.)
+user/
+
